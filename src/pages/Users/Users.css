@@ -1,0 +1,551 @@
+﻿.users-page {
+  width: 100%;
+  min-height: 100%;
+  padding: 26px;
+  color: #172033;
+  background: #f3f5f9;
+}
+
+.users-loading {
+  display: grid;
+  min-height: 100%;
+  place-items: center;
+  color: #7b8598;
+  background: #f3f5f9;
+}
+
+.users-header {
+  display: flex;
+  margin-bottom: 18px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.users-header p,
+.users-lock-card > p {
+  margin: 0 0 5px;
+  color: #178f79;
+  font-size: 11.5px;
+  font-weight: 900;
+  letter-spacing: .13em;
+}
+
+.users-header h1 {
+  margin: 0;
+  font-size: 29px;
+}
+
+.users-header span {
+  display: block;
+  margin-top: 6px;
+  color: #7a8498;
+  font-size: 12px;
+}
+
+.users-header-badges {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.users-count-badge,
+.users-access-badge {
+  display: flex;
+  min-height: 41px;
+  padding: 0 13px;
+  align-items: center;
+  gap: 7px;
+  border-radius: 11px;
+  font-size: 11.5px;
+  font-weight: 850;
+}
+
+.users-count-badge {
+  color: #5148d7;
+  border: 1px solid #d9d5ff;
+  background: #f4f2ff;
+}
+
+.users-access-badge {
+  color: #18765f;
+  border: 1px solid #c5eadf;
+  background: #edfaf6;
+}
+
+.users-message,
+.users-warning {
+  margin-bottom: 14px;
+  padding: 11px 13px;
+  border-radius: 10px;
+  font-size: 11.5px;
+}
+
+.users-message.success {
+  color: #18765f;
+  border: 1px solid #c5eadf;
+  background: #edfaf6;
+}
+
+.users-message.error {
+  color: #bb3043;
+  border: 1px solid #f1c2ca;
+  background: #fff2f4;
+}
+
+.users-warning {
+  color: #9b6513;
+  border: 1px solid #f0d7a8;
+  background: #fff9eb;
+}
+
+.users-grid {
+  display: grid;
+  grid-template-columns:
+    minmax(0, .92fr)
+    minmax(0, 1.08fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.user-account-card {
+  overflow: hidden;
+  border: 1px solid #dfe4ed;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow:
+    0 5px 18px
+      rgba(30, 40, 70, .035);
+}
+
+.user-account-card > header {
+  display: flex;
+  min-height: 86px;
+  padding: 17px 19px;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px solid #e8ebf1;
+}
+
+.user-role-icon {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  place-items: center;
+  color: #5148d7;
+  border-radius: 14px;
+  background: #f1efff;
+}
+
+.cashier-card .user-role-icon {
+  color: #178f79;
+  background: #eaf9f5;
+}
+
+.user-account-card header p {
+  margin: 0 0 4px;
+  color: #7c8699;
+  font-size: 10.5px;
+  font-weight: 900;
+  letter-spacing: .11em;
+}
+
+.user-account-card header h2 {
+  margin: 0;
+  font-size: 19px;
+}
+
+.user-status {
+  display: inline-flex;
+  min-height: 27px;
+  margin-left: auto;
+  padding: 0 9px;
+  align-items: center;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.user-status.active {
+  color: #168064;
+  background: #e9faf5;
+}
+
+.user-status.inactive {
+  color: #b72e42;
+  background: #ffecef;
+}
+
+.user-section-title {
+  padding: 12px 18px 0;
+  color: #273147;
+  font-size: 11.5px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.user-section-title.password-title {
+  padding-top: 15px;
+  border-top: 1px solid #edf0f4;
+}
+
+.user-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 13px 18px 18px;
+  gap: 11px;
+}
+
+.user-form-grid label {
+  display: grid;
+  gap: 6px;
+}
+
+.user-form-grid label > span,
+.user-readonly span {
+  color: #3e4960;
+  font-size: 10.5px;
+  font-weight: 850;
+}
+
+.user-form-grid input {
+  width: 100%;
+  min-height: 41px;
+  padding: 8px 10px;
+  border: 1px solid #dce1ea;
+  border-radius: 9px;
+  outline: none;
+  background: #fafbfe;
+}
+
+.user-form-grid input:focus,
+.users-password-input:focus-within {
+  border-color: #31bfa4;
+  box-shadow:
+    0 0 0 4px
+      rgba(49, 191, 164, .09);
+}
+
+.user-form-grid .wide {
+  grid-column: 1 / -1;
+}
+
+.user-readonly {
+  display: grid;
+  min-height: 62px;
+  padding: 10px;
+  align-content: center;
+  gap: 5px;
+  border: 1px solid #e1e5ed;
+  border-radius: 9px;
+  background: #f8f9fc;
+}
+
+.user-readonly strong {
+  color: #273147;
+  font-size: 11.5px;
+}
+
+.users-password-input {
+  display: flex;
+  min-height: 41px;
+  padding: 0 9px;
+  align-items: center;
+  gap: 7px;
+  color: #8993a5;
+  border: 1px solid #dce1ea;
+  border-radius: 9px;
+  background: #fafbfe;
+}
+
+.users-password-input input {
+  min-width: 0;
+  min-height: 38px;
+  padding: 0;
+  flex: 1;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+}
+
+.users-password-input button {
+  display: grid;
+  width: 30px;
+  height: 30px;
+  flex: 0 0 30px;
+  place-items: center;
+  color: #657086;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.user-primary-button,
+.user-secondary-button {
+  display: flex;
+  min-height: 43px;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border-radius: 10px;
+  font-size: 11.5px;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.user-primary-button {
+  color: #fff;
+  border: 0;
+  background: linear-gradient(
+    135deg,
+    #5148d7,
+    #31bfa4
+  );
+}
+
+.user-secondary-button {
+  color: #5148d7;
+  border: 1px solid #d9d5ff;
+  background: #f4f2ff;
+}
+
+.user-primary-button:disabled,
+.user-secondary-button:disabled {
+  opacity: .55;
+}
+
+.cashier-password-status {
+  display: flex;
+  margin: 14px 18px 0;
+  padding: 12px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border: 1px solid #c5eadf;
+  border-radius: 11px;
+  background: #edfaf6;
+}
+
+.cashier-password-status > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  color: #178f79;
+}
+
+.cashier-password-status strong,
+.cashier-password-status span {
+  display: block;
+}
+
+.cashier-password-status strong {
+  font-size: 11.5px;
+}
+
+.cashier-password-status > div span {
+  max-width: 470px;
+  margin-top: 4px;
+  color: #56746c;
+  font-size: 10.5px;
+  line-height: 1.5;
+}
+
+.cashier-password-status > span {
+  min-height: 25px;
+  padding: 0 8px;
+  align-content: center;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 900;
+}
+
+.cashier-password-status > span.configured {
+  color: #168064;
+  background: #d8f3eb;
+}
+
+.cashier-password-status > span.missing {
+  color: #b72e42;
+  background: #ffe0e5;
+}
+
+.cashier-active-option {
+  display: flex !important;
+  min-height: 43px;
+  padding: 0 11px;
+  align-items: center;
+  grid-template-columns: auto 1fr;
+  gap: 9px !important;
+  border: 1px solid #dce1ea;
+  border-radius: 9px;
+  background: #fafbfe;
+}
+
+.cashier-active-option input {
+  width: 16px;
+  min-height: 16px;
+  padding: 0;
+  accent-color: #31bfa4;
+}
+
+.cashier-access-note {
+  display: flex;
+  padding: 11px;
+  align-items: flex-start;
+  gap: 9px;
+  color: #178f79;
+  border: 1px solid #c5eadf;
+  border-radius: 10px;
+  background: #edfaf6;
+}
+
+.cashier-access-note strong,
+.cashier-access-note span {
+  display: block;
+}
+
+.cashier-access-note strong {
+  font-size: 11.5px;
+}
+
+.cashier-access-note span {
+  margin-top: 4px;
+  color: #56746c;
+  font-size: 10.5px;
+  line-height: 1.5;
+}
+
+.user-account-card > footer {
+  padding: 12px 18px;
+  color: #7d879a;
+  border-top: 1px solid #e8ebf1;
+  font-size: 11px;
+  background: #fafbfe;
+}
+
+.users-lock-page {
+  display: grid;
+  min-height: calc(100vh - 116px);
+  place-items: center;
+}
+
+.users-lock-card {
+  width: min(100%, 440px);
+  padding: 32px;
+  border: 1px solid #dfe4ed;
+  border-radius: 22px;
+  text-align: center;
+  background: #fff;
+  box-shadow:
+    0 25px 70px
+      rgba(30, 40, 70, .12);
+}
+
+.users-lock-icon {
+  display: grid;
+  width: 68px;
+  height: 68px;
+  margin: 0 auto 20px;
+  place-items: center;
+  color: #fff;
+  border-radius: 19px;
+  background: linear-gradient(
+    135deg,
+    #5148d7,
+    #31bfa4
+  );
+}
+
+.users-lock-card h1 {
+  margin: 0;
+  font-size: 27px;
+}
+
+.users-lock-card > span {
+  display: block;
+  margin: 10px 0 22px;
+  color: #7a8498;
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.users-lock-card label {
+  display: grid;
+  gap: 7px;
+  text-align: left;
+}
+
+.users-lock-card label > strong {
+  color: #3e4960;
+  font-size: 11px;
+}
+
+.users-unlock-button {
+  display: flex;
+  width: 100%;
+  min-height: 46px;
+  margin-top: 14px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #fff;
+  border: 0;
+  border-radius: 11px;
+  font-weight: 900;
+  background: linear-gradient(
+    135deg,
+    #5148d7,
+    #31bfa4
+  );
+  cursor: pointer;
+}
+
+.users-unlock-button:disabled {
+  opacity: .55;
+}
+
+.users-lock-card small {
+  display: block;
+  margin-top: 13px;
+  color: #9099aa;
+  font-size: 10.5px;
+}
+
+@media (max-width: 1120px) {
+  .users-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .users-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 700px) {
+  .users-page {
+    padding: 18px;
+  }
+
+  .users-header-badges {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .user-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .user-form-grid .wide {
+    grid-column: auto;
+  }
+
+  .cashier-password-status {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

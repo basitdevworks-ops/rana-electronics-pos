@@ -1,0 +1,66 @@
+@import "../../styles/record-pages.css";
+
+.product-form-page {
+  --record-accent: #6257e8;
+}
+
+.product-form-eyebrow {
+  margin: 0 0 5px !important;
+  color: #178f79 !important;
+  font-size: 11px !important;
+  font-weight: 850;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.product-form-error {
+  margin-bottom: 18px;
+  padding: 13px 15px;
+  border: 1px solid #f1c3ca;
+  border-radius: 11px;
+  color: #bd3043;
+  font-size: 12px;
+  background: #fff3f5;
+}
+
+.product-form-loading {
+  display: grid;
+  width: 100%;
+  min-height: 100%;
+  place-items: center;
+  color: #7b8598;
+  background: #f3f5f9;
+}
+
+.product-serial-field,
+.product-notes-field {
+  margin-top: 20px;
+}
+
+.product-serial-field small {
+  color: #7f899c;
+  font-size: 12px;
+}
+
+.product-save-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.product-save-button:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.record-header .outline-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.product-category-field small {
+  color: #7f899c;
+  font-size: 12px;
+  line-height: 1.4;
+}

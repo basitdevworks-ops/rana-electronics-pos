@@ -1,0 +1,386 @@
+@import "../../styles/record-pages.css";
+
+.installment-details-page {
+  --record-accent: #6257e8;
+}
+
+.installment-details-eyebrow {
+  margin: 0 0 5px !important;
+  color: #178f79 !important;
+  font-size: 11px !important;
+  font-weight: 850;
+  letter-spacing: .12em;
+}
+
+.installment-detail-actions {
+  display: flex;
+  gap: 9px;
+}
+
+.installment-detail-actions button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.installment-details-loading {
+  display: grid;
+  min-height: 100%;
+  place-items: center;
+  color: #7b8598;
+  background: #f3f5f9;
+}
+
+.installment-details-message,
+.installment-details-error {
+  margin-bottom: 16px;
+  padding: 12px 14px;
+  border-radius: 11px;
+  font-size: 12px;
+}
+
+.installment-details-message {
+  color: #18765f;
+  border: 1px solid #c5eadf;
+  background: #edfaf6;
+}
+
+.installment-details-error {
+  color: #bb3043;
+  border: 1px solid #f1c2ca;
+  background: #fff2f4;
+}
+
+.installment-details-page .summary-tile {
+  display: flex;
+  min-height: 105px;
+  flex-direction: column;
+  justify-content: center;
+  color: #6257e8;
+}
+
+.installment-details-page .summary-tile span {
+  color: #7d879a;
+}
+
+.installment-remaining {
+  color: #fff !important;
+  border-color: transparent !important;
+  background: linear-gradient(135deg, #5148d7, #31bfa4) !important;
+}
+
+.installment-remaining span,
+.installment-remaining strong {
+  color: #fff !important;
+}
+
+.detail-wide {
+  grid-column: 1 / -1;
+}
+
+.installment-detail-status,
+.schedule-status {
+  display: inline-flex;
+  width: fit-content;
+  min-height: 27px;
+  padding: 0 9px;
+  align-items: center;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: capitalize;
+}
+
+.installment-detail-status.active,
+.schedule-status.pending {
+  color: #4d44c7;
+  background: #f2f0ff;
+}
+
+.installment-detail-status.overdue,
+.schedule-status.overdue {
+  color: #b72e42;
+  background: #ffecef;
+}
+
+.installment-detail-status.completed,
+.schedule-status.paid {
+  color: #168064;
+  background: #e9faf5;
+}
+
+.schedule-status.partial {
+  color: #a56911;
+  background: #fff3de;
+}
+
+.schedule-overdue {
+  background: #fff7f8;
+}
+
+.payment-history {
+  display: grid;
+  gap: 10px;
+}
+
+.payment-history article {
+  display: flex;
+  padding: 13px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  border: 1px solid #e5e8ef;
+  border-radius: 12px;
+  background: #fafbfe;
+}
+
+.payment-history article > div:last-child {
+  text-align: right;
+}
+
+.payment-history strong,
+.payment-history span {
+  display: block;
+}
+
+.payment-history span {
+  margin-top: 4px;
+  color: #8791a3;
+  font-size: 11px;
+  text-transform: capitalize;
+}
+
+
+.installment-print-button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.payment-history article > div:last-child button {
+  display: inline-flex;
+  min-height: 28px;
+  margin-top: 7px;
+  padding: 0 9px;
+  align-items: center;
+  gap: 5px;
+  color: #5148d7;
+  border: 1px solid #d9d5ff;
+  border-radius: 8px;
+  font-size: 10.5px;
+  font-weight: 800;
+  background: #f4f2ff;
+  cursor: pointer;
+}
+
+.payment-history article > div:last-child button:disabled {
+  opacity: .55;
+}
+
+.payment-history article > div:last-child small {
+  display: block;
+  margin-top: 5px;
+  color: #7b8598;
+  font-size: 10.5px;
+}
+
+.installment-details-page .installment-summary-row {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.installment-details-page .installment-summary-row .summary-tile {
+  min-height: 88px;
+  padding: 12px 14px;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 5px;
+}
+
+.installment-details-page .installment-summary-row .summary-tile svg {
+  width: 18px;
+  height: 18px;
+}
+
+.installment-details-page .installment-summary-row .summary-tile span {
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.installment-details-page .installment-summary-row .summary-tile strong {
+  margin-top: 2px;
+  font-size: 15px;
+}
+
+.installment-remaining {
+  color: #fff !important;
+  border-color: transparent !important;
+  background: linear-gradient(135deg, #5148d7, #31bfa4) !important;
+}
+
+.installment-remaining span,
+.installment-remaining strong {
+  color: #fff !important;
+}
+
+@media (max-width: 1050px) {
+  .installment-details-page .installment-summary-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .installment-details-page .installment-summary-row {
+    grid-template-columns: 1fr;
+  }
+
+  .installment-detail-actions {
+    flex-wrap: wrap;
+  }
+}
+
+/* v1.2 admin installment-payment correction */
+.payment-history-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.payment-history article > div:last-child .payment-edit-button {
+  color: #9a5a0d;
+  border-color: #f0d3a4;
+  background: #fff7e9;
+}
+
+.installment-edit-overlay {
+  position: fixed;
+  z-index: 1200;
+  inset: 0;
+  display: grid;
+  padding: 24px;
+  place-items: center;
+  background: rgba(18, 25, 40, .55);
+  backdrop-filter: blur(3px);
+}
+
+.installment-edit-modal {
+  width: min(680px, 96vw);
+  max-height: 90vh;
+  overflow-y: auto;
+  border: 1px solid #dfe4ed;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 24px 70px rgba(18, 25, 40, .24);
+}
+
+.installment-edit-modal > header {
+  padding: 20px 22px 14px;
+  border-bottom: 1px solid #e7eaf0;
+}
+
+.installment-edit-modal > header p {
+  margin: 0 0 5px;
+  color: #a45e0a;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: .11em;
+}
+
+.installment-edit-modal > header h2 {
+  margin: 0;
+  color: #172033;
+  font-size: 21px;
+}
+
+.installment-edit-modal > header span {
+  display: block;
+  margin-top: 7px;
+  color: #7a8498;
+  font-size: 12px;
+}
+
+.installment-edit-warning {
+  margin: 14px 22px 0;
+  padding: 10px 12px;
+  color: #7d581f;
+  border: 1px solid #efd7ae;
+  border-radius: 10px;
+  font-size: 12px;
+  line-height: 1.45;
+  background: #fff9ef;
+}
+
+.installment-edit-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 18px 22px;
+  gap: 14px;
+}
+
+.installment-edit-grid label {
+  display: grid;
+  gap: 6px;
+}
+
+.installment-edit-grid label > span {
+  color: #556075;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.installment-edit-grid input,
+.installment-edit-grid select,
+.installment-edit-grid textarea {
+  width: 100%;
+  min-height: 42px;
+  padding: 9px 11px;
+  color: #172033;
+  border: 1px solid #d9dfe9;
+  border-radius: 10px;
+  outline: none;
+  background: #fff;
+}
+
+.installment-edit-grid textarea {
+  min-height: 78px;
+  resize: vertical;
+}
+
+.installment-edit-grid input:focus,
+.installment-edit-grid select:focus,
+.installment-edit-grid textarea:focus {
+  border-color: #7067e8;
+  box-shadow: 0 0 0 3px rgba(112, 103, 232, .1);
+}
+
+.installment-edit-wide {
+  grid-column: 1 / -1;
+}
+
+.admin-password-field {
+  padding: 11px;
+  border: 1px solid #efc4cb;
+  border-radius: 11px;
+  background: #fff7f8;
+}
+
+.installment-edit-modal > footer {
+  display: flex;
+  padding: 14px 22px 20px;
+  justify-content: flex-end;
+  gap: 10px;
+  border-top: 1px solid #edf0f4;
+}
+
+@media (max-width: 640px) {
+  .installment-edit-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .installment-edit-wide {
+    grid-column: auto;
+  }
+}
+

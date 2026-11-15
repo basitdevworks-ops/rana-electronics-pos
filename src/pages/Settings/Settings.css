@@ -1,0 +1,287 @@
+.settings-page {
+  width: 100%;
+  min-height: 100%;
+  padding: 26px;
+  color: #172033;
+  background: #f3f5f9;
+}
+
+.settings-page-header {
+  margin-bottom: 16px;
+}
+
+.settings-page-header p {
+  margin: 0 0 4px;
+  color: #178f79;
+  font-size: 11.5px;
+  font-weight: 900;
+  letter-spacing: .13em;
+}
+
+.settings-page-header h1 {
+  margin: 0;
+  font-size: 29px;
+}
+
+.settings-page-header span {
+  display: block;
+  margin-top: 5px;
+  color: #7b8598;
+  font-size: 12px;
+}
+
+.settings-message {
+  margin-bottom: 14px;
+  padding: 11px 13px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+.settings-message.success {
+  color: #18765f;
+  border: 1px solid #c5eadf;
+  background: #edfaf6;
+}
+
+.settings-message.error {
+  color: #bb3043;
+  border: 1px solid #f1c2ca;
+  background: #fff2f4;
+}
+
+.settings-loading {
+  display: grid;
+  min-height: 100%;
+  place-items: center;
+  color: #7b8598;
+  background: #f3f5f9;
+}
+
+.settings-quick-grid {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.55fr)
+    minmax(390px, .85fr);
+  gap: 16px;
+  margin-bottom: 16px;
+  align-items: stretch;
+}
+
+.settings-card {
+  overflow: hidden;
+  border: 1px solid #dfe4ed;
+  border-radius: 17px;
+  background: #fff;
+  box-shadow:
+    0 5px 18px
+      rgba(30, 40, 70, .035);
+}
+
+.settings-card > header {
+  display: flex;
+  min-height: 76px;
+  padding: 16px 18px;
+  align-items: center;
+  gap: 11px;
+  border-bottom: 1px solid #e8ebf1;
+}
+
+.settings-card-icon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  place-items: center;
+  color: #5148d7;
+  border-radius: 12px;
+  background: #f1efff;
+}
+
+.settings-card-icon.cnic-icon {
+  color: #178f79;
+  background: #eaf9f5;
+}
+
+.settings-card header h2 {
+  margin: 0;
+  color: #172033;
+  font-size: 16px;
+}
+
+.settings-card header p {
+  margin: 4px 0 0;
+  color: #8993a5;
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+.settings-form-grid,
+.cnic-compact-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 16px 18px;
+  gap: 12px;
+}
+
+.settings-form-grid label,
+.cnic-compact-form label {
+  display: grid;
+  gap: 6px;
+}
+
+.settings-form-grid span,
+.cnic-compact-form span,
+.settings-readonly span {
+  color: #3e4960;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.settings-form-grid input,
+.settings-form-grid textarea,
+.cnic-compact-form input {
+  width: 100%;
+  min-height: 41px;
+  padding: 8px 10px;
+  border: 1px solid #dce1ea;
+  border-radius: 9px;
+  outline: none;
+  background: #fafbfe;
+}
+
+.settings-form-grid input:focus,
+.settings-form-grid textarea:focus,
+.cnic-compact-form input:focus {
+  border-color: #31bfa4;
+  box-shadow:
+    0 0 0 4px
+      rgba(49, 191, 164, .09);
+}
+
+.settings-form-grid textarea {
+  min-height: 70px;
+  resize: vertical;
+}
+
+.settings-form-grid .wide,
+.cnic-compact-form .wide {
+  grid-column: 1 / -1;
+}
+
+.settings-card-footer {
+  display: flex;
+  min-height: 62px;
+  padding: 12px 18px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  border-top: 1px solid #e8ebf1;
+  background: #fafbfe;
+}
+
+.settings-card-footer > span {
+  color: #7d879a;
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+.settings-card-footer button {
+  display: flex;
+  min-height: 40px;
+  padding: 0 14px;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 7px;
+  color: #fff;
+  border: 0;
+  border-radius: 10px;
+  font-size: 11.5px;
+  font-weight: 850;
+  background: linear-gradient(
+    135deg,
+    #5148d7,
+    #31bfa4
+  );
+  cursor: pointer;
+}
+
+.settings-card-footer button:disabled {
+  opacity: .55;
+}
+
+.cnic-compact-card > header {
+  align-items: center;
+}
+
+.cnic-status {
+  display: inline-flex;
+  min-height: 28px;
+  margin-left: auto;
+  padding: 0 9px;
+  align-items: center;
+  border-radius: 999px;
+  font-family: Consolas, monospace;
+  font-size: 11px;
+  font-weight: 850;
+  white-space: nowrap;
+}
+
+.cnic-status.configured {
+  color: #168064;
+  background: #e9faf5;
+}
+
+.cnic-status.missing {
+  color: #b72e42;
+  background: #ffecef;
+}
+
+.cnic-compact-form {
+  padding-bottom: 14px;
+}
+
+.cnic-footer {
+  align-items: center;
+}
+
+
+@media (max-width: 1180px) {
+  .settings-quick-grid {
+    grid-template-columns: 1fr;
+  }
+
+
+}
+
+@media (max-width: 700px) {
+  .settings-page {
+    padding: 18px;
+  }
+
+  .settings-form-grid,
+  .cnic-compact-form {
+    grid-template-columns: 1fr;
+  }
+
+  .settings-form-grid .wide,
+  .cnic-compact-form .wide {
+    grid-column: auto;
+  }
+
+  .cnic-status {
+    margin-left: 0;
+  }
+
+  .settings-card > header {
+    flex-wrap: wrap;
+  }
+
+  .settings-card-footer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .settings-card-footer button {
+    justify-content: center;
+  }
+}

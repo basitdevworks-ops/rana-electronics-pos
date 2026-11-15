@@ -1,0 +1,70 @@
+﻿@import "../../styles/record-pages.css";
+
+.sale-details-page {
+  --record-accent: #6257e8;
+}
+
+.sale-details-eyebrow {
+  margin: 0 0 5px !important;
+  color: #178f79 !important;
+  font-size: 11px !important;
+  font-weight: 850;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.sale-details-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sale-details-header-actions button,
+.sale-detail-actions button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.sale-details-loading {
+  display: grid;
+  width: 100%;
+  min-height: 100%;
+  place-items: center;
+  color: #7b8598;
+  background: #f3f5f9;
+}
+
+.sale-details-error {
+  margin-bottom: 18px;
+  padding: 13px 15px;
+  border: 1px solid #f1c3ca;
+  border-radius: 11px;
+  color: #bd3043;
+  font-size: 12px;
+  background: #fff3f5;
+}
+
+.sale-detail-grand {
+  color: #ffffff;
+  border-color: transparent;
+  background: linear-gradient(
+    135deg,
+    #5148d7,
+    #31bfa4
+  );
+}
+
+.sale-detail-grand span,
+.sale-detail-grand strong {
+  color: #ffffff;
+}
+
+.sale-detail-actions {
+  flex-direction: column;
+}
+
+.sale-detail-actions button {
+  width: 100%;
+}

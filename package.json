@@ -1,0 +1,103 @@
+{
+  "name": "rana-electronics-pos",
+  "private": true,
+  "version": "1.3.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --base ./",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "electron": "wait-on http://localhost:5173 && electron .",
+    "dev:electron": "concurrently \"npm run dev\" \"npm run electron\"",
+    "dist": "npm run build && electron-builder --win nsis --x64 --publish never"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^13.0.1",
+    "lucide-react": "^1.25.0",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "devDependencies": {
+    "@electron/rebuild": "^4.2.0",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.3",
+    "concurrently": "^10.0.3",
+    "electron": "^42.5.0",
+    "electron-builder": "^26.15.3",
+    "oxlint": "^1.74.0",
+    "vite": "^8.1.1",
+    "wait-on": "^9.0.10"
+  },
+  "main": "electron/main.cjs",
+  "productName": "Rana Electronics POS",
+  "build": {
+    "win": {
+      "icon": "build/rana-electronics.ico",
+      "executableName": "Rana Electronics POS",
+      "requestedExecutionLevel": "asInvoker",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "appId": "com.ranaelectronics.pos",
+    "productName": "Rana Electronics POS",
+    "artifactName": "Rana Electronics POS Setup ${version}.${ext}",
+    "copyright": "Copyright © 2026 Rana Electronics",
+    "asar": true,
+    "npmRebuild": true,
+    "nodeGypRebuild": false,
+    "compression": "normal",
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "build/**/*",
+      "package.json",
+      "!**/*client_secret*.json",
+      "!**/*credentials*.json",
+      "!**/.env",
+      "!**/.env.*",
+      "!**/*.ps1",
+      "!**/*.map",
+      "!docs/**/*",
+      "!scripts/**/*",
+      "!src/**/*",
+      "!rana_installments_patch/**/*",
+      "electron/google-oauth.json"
+    ],
+    "asarUnpack": [
+      "node_modules/better-sqlite3/**/*"
+    ],
+    "directories": {
+      "buildResources": "build",
+      "output": "release"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Rana Electronics POS",
+      "uninstallDisplayName": "Rana Electronics POS",
+      "runAfterFinish": true,
+      "deleteAppDataOnUninstall": false,
+      "installerIcon": "build/rana-electronics.ico",
+      "uninstallerIcon": "build/rana-electronics.ico",
+      "installerHeaderIcon": "build/rana-electronics.ico",
+      "displayLanguageSelector": false
+    }
+  },
+  "description": "Rana Electronics point of sale, billing, inventory, returns, installments, customers, suppliers, expenses, reports and backup system.",
+  "author": {
+    "name": "Rana Electronics"
+  }
+}

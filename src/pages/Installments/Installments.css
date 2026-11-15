@@ -1,0 +1,434 @@
+.installments-page {
+  width: 100%;
+  min-height: 100%;
+  padding: 28px;
+  color: #172033;
+  background: #f3f5f9;
+}
+
+.installments-header {
+  display: flex;
+  margin-bottom: 22px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.installments-header p {
+  margin: 0 0 5px;
+  color: #178f79;
+  font-size: 12px;
+  font-weight: 850;
+  letter-spacing: .12em;
+}
+
+.installments-header h1 {
+  margin: 0;
+  font-size: 31px;
+}
+
+.installments-header span {
+  display: block;
+  margin-top: 7px;
+  color: #7a8498;
+  font-size: 13px;
+}
+
+.installments-header > button {
+  display: flex;
+  min-height: 44px;
+  padding: 0 17px;
+  align-items: center;
+  gap: 8px;
+  border: 0;
+  border-radius: 12px;
+  color: #fff;
+  font-weight: 750;
+  background: linear-gradient(135deg, #5148d7, #31bfa4);
+  cursor: pointer;
+}
+
+.installment-message {
+  margin-bottom: 16px;
+  padding: 12px 14px;
+  border-radius: 11px;
+  font-size: 12px;
+}
+
+.installment-message.success {
+  color: #18765f;
+  border: 1px solid #c5eadf;
+  background: #edfaf6;
+}
+
+.installment-message.error {
+  color: #bb3043;
+  border: 1px solid #f1c2ca;
+  background: #fff2f4;
+}
+
+.installment-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.installment-summary article {
+  display: flex;
+  min-height: 104px;
+  padding: 19px;
+  align-items: center;
+  gap: 14px;
+  color: #6257e8;
+  border: 1px solid #e1e5ed;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.installment-summary span,
+.installment-summary strong,
+.installment-summary small {
+  display: block;
+}
+
+.installment-summary span {
+  color: #7d879a;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.installment-summary strong {
+  margin-top: 8px;
+  color: #172033;
+  font-size: 22px;
+}
+
+.installment-summary small {
+  margin-top: 4px;
+  color: #bd3043;
+}
+
+.installment-summary .danger {
+  color: #c93448;
+  border-color: #f0c9cf;
+  background: #fff7f8;
+}
+
+.installment-panel {
+  overflow: hidden;
+  border: 1px solid #e1e5ed;
+  border-radius: 18px;
+  background: #fff;
+}
+
+.installment-panel > header {
+  display: flex;
+  padding: 16px;
+  gap: 11px;
+  border-bottom: 1px solid #e8ebf1;
+}
+
+.installment-panel > header label {
+  display: flex;
+  height: 44px;
+  min-width: 280px;
+  flex: 1;
+  padding: 0 14px;
+  align-items: center;
+  gap: 10px;
+  color: #8993a7;
+  border: 1px solid #dce1ea;
+  border-radius: 12px;
+  background: #fafbfe;
+}
+
+.installment-panel input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+}
+
+.installment-panel select {
+  width: 200px;
+  padding: 0 11px;
+  border: 1px solid #dce1ea;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.installment-table-shell {
+  overflow-x: auto;
+}
+
+.installment-panel table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.installment-panel th {
+  padding: 13px 12px;
+  color: #69748a;
+  font-size: 11px;
+  text-align: left;
+  text-transform: uppercase;
+  background: #f8f9fc;
+}
+
+.installment-panel td {
+  padding: 13px 12px;
+  color: #4d576b;
+  font-size: 11.5px;
+  border-top: 1px solid #edf0f4;
+}
+
+.installment-panel td strong,
+.installment-panel td small {
+  display: block;
+}
+
+.installment-panel td small {
+  margin-top: 4px;
+  color: #949cad;
+  font-size: 10.5px;
+}
+
+.installment-panel .empty {
+  height: 180px;
+  text-align: center;
+}
+
+.overdue-row {
+  background: #fff7f8;
+}
+
+.account-status {
+  display: inline-flex;
+  min-height: 27px;
+  padding: 0 9px;
+  align-items: center;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 800;
+  text-transform: capitalize;
+}
+
+.account-status.active {
+  color: #4d44c7;
+  background: #f2f0ff;
+}
+
+.account-status.overdue {
+  color: #b72e42;
+  background: #ffecef;
+}
+
+.account-status.completed {
+  color: #168064;
+  background: #e9faf5;
+}
+
+.account-actions {
+  display: flex;
+  gap: 7px;
+}
+
+.account-actions button {
+  display: grid;
+  min-width: 34px;
+  height: 34px;
+  padding: 0 10px;
+  place-items: center;
+  color: #5d6780;
+  border: 1px solid #dde2eb;
+  border-radius: 10px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.account-actions .pay {
+  color: #fff;
+  border: 0;
+  font-weight: 800;
+  background: linear-gradient(135deg, #5148d7, #31bfa4);
+}
+
+@media (max-width: 1000px) {
+  .installment-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+
+.account-actions .pay {
+  display: inline-flex;
+  min-width: 88px;
+  padding: 0 11px;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+}
+
+.installment-status-help {
+  display: flex;
+  padding: 9px 13px;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 7px;
+  border-bottom: 1px solid #edf0f4;
+  background: #fafbfe;
+}
+
+.installment-status-help span {
+  display: inline-flex;
+  min-height: 25px;
+  padding: 0 8px;
+  align-items: center;
+  border-radius: 999px;
+  font-size: 9.5px;
+  font-weight: 900;
+}
+
+.installment-status-help .blue {
+  color: #3263c8;
+  background: #eaf1ff;
+}
+
+.installment-status-help .orange {
+  color: #a35f09;
+  background: #fff0d7;
+}
+
+.installment-status-help .red {
+  color: #b72e42;
+  background: #ffe7eb;
+}
+
+.installment-status-help .green {
+  color: #168064;
+  background: #ddf6ee;
+}
+
+.installment-account-row {
+  transition:
+    background .18s ease,
+    box-shadow .18s ease;
+}
+
+.installment-account-row.active {
+  background: #f8fbff;
+  box-shadow: inset 4px 0 0 #4f7ee8;
+}
+
+.installment-account-row.due {
+  background: #fff9ed;
+  box-shadow: inset 4px 0 0 #e39324;
+}
+
+.installment-account-row.overdue {
+  background: #fff4f6;
+  box-shadow: inset 4px 0 0 #dc3e55;
+}
+
+.installment-account-row.completed {
+  background: #f1fbf7;
+  box-shadow: inset 4px 0 0 #1b9b78;
+}
+
+.account-status.due {
+  color: #a35f09;
+  background: #fff0d7;
+}
+
+@media (max-width: 760px) {
+  .installment-status-help {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+}
+
+
+/* Installment sequence clarity */
+.account-status-stack {
+  display: flex;
+  min-width: 150px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+}
+
+.account-status {
+  white-space: nowrap;
+  text-transform: none;
+}
+
+.account-status.paid {
+  color: #168064;
+  background: #ddf6ee;
+}
+
+.installment-panel th:nth-child(8),
+.installment-panel td:nth-child(8) {
+  min-width: 168px;
+}
+
+/* v1.2 late-customer report + address search */
+.installments-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.installments-header-actions button {
+  display: inline-flex;
+  min-height: 44px;
+  padding: 0 16px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.installments-header-actions .new-installment-sale {
+  border: 0;
+  color: #fff;
+  background:
+    linear-gradient(
+      135deg,
+      #5148d7,
+      #31bfa4
+    );
+}
+
+.installments-header-actions .late-customers-print {
+  color: #b72e42;
+  border: 1px solid #efc4cb;
+  background: #fff5f6;
+}
+
+.installments-header-actions .late-customers-print:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+.installment-panel td .customer-address {
+  max-width: 240px;
+  color: #687389;
+  white-space: normal;
+  line-height: 1.35;
+}
+
+@media (max-width: 860px) {
+  .installments-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .installments-header-actions {
+    flex-wrap: wrap;
+  }
+}
+

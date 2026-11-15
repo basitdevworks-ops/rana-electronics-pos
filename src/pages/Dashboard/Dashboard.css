@@ -1,0 +1,731 @@
+.dashboard-page {
+  width: 100%;
+  min-height: 100%;
+  padding: 26px;
+  color: #172033;
+  background: #f3f5f9;
+}
+
+.dashboard-loading {
+  display: grid;
+  min-height: 100%;
+  place-items: center;
+  color: #7b8598;
+  background: #f3f5f9;
+}
+
+.dashboard-header {
+  display: flex;
+  margin-bottom: 18px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.dashboard-header p {
+  margin: 0 0 5px;
+  color: #178f79;
+  font-size: 11.5px;
+  font-weight: 900;
+  letter-spacing: .13em;
+}
+
+.dashboard-header h1 {
+  margin: 0;
+  font-size: 29px;
+  letter-spacing: -.03em;
+}
+
+.dashboard-header span {
+  display: block;
+  margin-top: 6px;
+  color: #7a8498;
+  font-size: 12px;
+}
+
+.dashboard-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.dashboard-actions button {
+  display: flex;
+  min-height: 41px;
+  padding: 0 13px;
+  align-items: center;
+  gap: 7px;
+  color: #526077;
+  border: 1px solid #dce1ea;
+  border-radius: 11px;
+  font-size: 11.5px;
+  font-weight: 850;
+  background: #fff;
+  cursor: pointer;
+}
+
+.dashboard-actions button:disabled {
+  opacity: .55;
+}
+
+.dashboard-actions .spin {
+  animation: dashboard-spin .9s linear infinite;
+}
+
+@keyframes dashboard-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.dashboard-error {
+  margin-bottom: 14px;
+  padding: 11px 13px;
+  color: #bd3043;
+  border: 1px solid #f2c5cb;
+  border-radius: 10px;
+  font-size: 11.5px;
+  background: #fff3f5;
+}
+
+.dashboard-top-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.dashboard-top-card {
+  display: flex;
+  min-height: 132px;
+  padding: 20px 22px;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+  border: 1px solid #dfe4ed;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 5px 18px rgba(30, 40, 70, .035);
+}
+
+.dashboard-top-card span,
+.dashboard-top-card strong,
+.dashboard-top-card small {
+  display: block;
+}
+
+.dashboard-top-card span {
+  color: #57647b;
+  font-size: 12px;
+  font-weight: 850;
+}
+
+.dashboard-top-card strong {
+  margin-top: 8px;
+  color: #172033;
+  font-size: 27px;
+  line-height: 1.1;
+}
+
+.dashboard-top-card small {
+  margin-top: 8px;
+  color: #7e899c;
+  font-size: 11.5px;
+  line-height: 1.45;
+}
+
+.dashboard-top-card-icon {
+  display: grid;
+  width: 46px;
+  height: 46px;
+  flex: 0 0 46px;
+  place-items: center;
+  border-radius: 13px;
+}
+
+.dashboard-top-card.blue .dashboard-top-card-icon {
+  color: #2377c9;
+  background: #eaf5ff;
+}
+
+.dashboard-top-card.green .dashboard-top-card-icon {
+  color: #168064;
+  background: #e9faf5;
+}
+
+.dashboard-top-card.purple .dashboard-top-card-icon {
+  color: #6156e5;
+  background: #f1efff;
+}
+
+.dashboard-top-card.orange .dashboard-top-card-icon {
+  color: #b76815;
+  background: #fff3e3;
+}
+
+.dashboard-cash-flow {
+  margin-top: 14px;
+  overflow: hidden;
+  border: 1px solid #dfe4ed;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 5px 18px rgba(30, 40, 70, .035);
+}
+
+.dashboard-cash-flow > header {
+  display: flex;
+  min-height: 74px;
+  padding: 16px 20px;
+  align-items: center;
+  border-bottom: 1px solid #e8ebf1;
+}
+
+.dashboard-cash-flow > header > div {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: #178f79;
+}
+
+.dashboard-cash-flow h2 {
+  margin: 0;
+  color: #172033;
+  font-size: 18px;
+}
+
+.dashboard-cash-flow p {
+  margin: 5px 0 0;
+  color: #7b8598;
+  font-size: 11.5px;
+}
+
+.dashboard-cash-flow-list {
+  display: grid;
+  padding: 12px 18px 17px;
+  gap: 8px;
+}
+
+.dashboard-cash-flow-list article {
+  display: flex;
+  min-height: 50px;
+  padding: 0 14px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  border: 1px solid #e0e5ed;
+  border-radius: 10px;
+  background: #f9fafc;
+}
+
+.dashboard-cash-flow-list span {
+  color: #28354c;
+  font-size: 12px;
+}
+
+.dashboard-cash-flow-list strong {
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.dashboard-cash-flow-list strong.positive {
+  color: #16914f;
+}
+
+.dashboard-cash-flow-list strong.negative {
+  color: #d23445;
+}
+
+.dashboard-cash-flow-list .final-net-cash-row {
+  margin-top: 2px;
+  border-color: #afd2ff;
+  background: #edf5ff;
+}
+
+.dashboard-cash-flow-list .final-net-cash-row span {
+  font-weight: 850;
+}
+
+.dashboard-cash-flow-list .final-net-cash-row strong {
+  color: #14884d;
+  font-size: 14px;
+}
+
+.dashboard-section-card {
+  margin-top: 14px;
+  overflow: hidden;
+  border: 1px solid #dfe4ed;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 5px 18px rgba(30, 40, 70, .035);
+}
+
+.dashboard-section-card > header {
+  display: flex;
+  min-height: 72px;
+  padding: 14px 17px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 1px solid #e8ebf1;
+}
+
+.dashboard-section-card h2 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.dashboard-section-card p {
+  margin: 5px 0 0;
+  color: #8993a5;
+  font-size: 10.5px;
+}
+
+.dashboard-count-badge {
+  display: inline-flex;
+  min-height: 28px;
+  padding: 0 10px;
+  align-items: center;
+  color: #5148d7;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 900;
+  background: #f1efff;
+}
+
+.dashboard-installment-list {
+  display: grid;
+  padding: 12px;
+  gap: 9px;
+}
+
+.dashboard-installment-row {
+  display: grid;
+  grid-template-columns:
+    minmax(250px, 1.2fr)
+    minmax(190px, .8fr)
+    minmax(165px, .65fr)
+    minmax(190px, .7fr);
+  min-height: 96px;
+  padding: 13px;
+  align-items: center;
+  gap: 14px;
+  border: 1px solid #e2e6ed;
+  border-left: 5px solid #4f7ee8;
+  border-radius: 12px;
+  background: #fbfcff;
+}
+
+.dashboard-installment-row.due {
+  border-left-color: #e39324;
+  background: #fffaf1;
+}
+
+.dashboard-installment-row.late {
+  border-left-color: #dc3e55;
+  background: #fff6f7;
+}
+
+.dashboard-installment-row.completed {
+  border-left-color: #1b9b78;
+  background: #f3fcf9;
+}
+
+.dashboard-customer-main {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 11px;
+}
+
+.dashboard-customer-avatar {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  place-items: center;
+  color: #fff;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 900;
+  background: linear-gradient(135deg, #5148d7, #31bfa4);
+}
+
+.dashboard-customer-main strong,
+.dashboard-customer-main span,
+.dashboard-customer-main small {
+  display: block;
+}
+
+.dashboard-customer-main strong {
+  overflow: hidden;
+  font-size: 11.5px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dashboard-customer-main span {
+  margin-top: 4px;
+  overflow: hidden;
+  color: #667186;
+  font-size: 10.5px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dashboard-customer-main small {
+  margin-top: 4px;
+  color: #929bad;
+  font-size: 9.5px;
+}
+
+.dashboard-progress-cell {
+  display: grid;
+  gap: 8px;
+}
+
+.dashboard-progress-cell > div:first-child {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.dashboard-progress-cell span,
+.dashboard-progress-cell strong,
+.dashboard-next-payment span,
+.dashboard-next-payment strong,
+.dashboard-next-payment small {
+  display: block;
+}
+
+.dashboard-progress-cell span,
+.dashboard-next-payment span {
+  color: #7a8497;
+  font-size: 9.5px;
+}
+
+.dashboard-progress-cell strong,
+.dashboard-next-payment strong {
+  font-size: 11.5px;
+}
+
+.dashboard-progress-track {
+  height: 8px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #e6eaf1;
+}
+
+.dashboard-progress-track > span {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #5148d7, #31bfa4);
+}
+
+.dashboard-next-payment strong {
+  margin-top: 5px;
+}
+
+.dashboard-next-payment small {
+  margin-top: 5px;
+  color: #5148d7;
+  font-size: 10.5px;
+  font-weight: 850;
+}
+
+.dashboard-status-cell {
+  display: grid;
+  justify-items: end;
+  gap: 7px;
+}
+
+.dashboard-paid-badge,
+.dashboard-installment-status {
+  display: inline-flex;
+  min-height: 25px;
+  padding: 0 8px;
+  align-items: center;
+  border-radius: 999px;
+  font-size: 9.5px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.dashboard-paid-badge {
+  color: #168064;
+  background: #ddf6ee;
+}
+
+.dashboard-installment-status.upcoming {
+  color: #3263c8;
+  background: #eaf1ff;
+}
+
+.dashboard-installment-status.due {
+  color: #a35f09;
+  background: #fff0d7;
+}
+
+.dashboard-installment-status.late {
+  color: #b72e42;
+  background: #ffe7eb;
+}
+
+.dashboard-installment-status.completed {
+  color: #168064;
+  background: #ddf6ee;
+}
+
+.dashboard-status-cell button {
+  min-height: 31px;
+  padding: 0 10px;
+  color: #5148d7;
+  border: 1px solid #d9d5ff;
+  border-radius: 8px;
+  font-size: 9.5px;
+  font-weight: 900;
+  background: #f4f2ff;
+  cursor: pointer;
+}
+
+.dashboard-empty-state {
+  display: grid;
+  min-height: 185px;
+  padding: 20px;
+  place-items: center;
+  align-content: center;
+  gap: 8px;
+  color: #99a1b0;
+  text-align: center;
+}
+
+.dashboard-empty-state.compact {
+  min-height: 150px;
+}
+
+.dashboard-empty-state strong {
+  color: #172033;
+  font-size: 12px;
+}
+
+.dashboard-empty-state span {
+  max-width: 330px;
+  font-size: 10.5px;
+  line-height: 1.5;
+}
+
+.dashboard-low-stock-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.dashboard-low-stock-grid article {
+  display: flex;
+  min-height: 68px;
+  padding: 12px 16px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-right: 1px solid #edf0f4;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.dashboard-low-stock-grid article:nth-child(2n) {
+  border-right: 0;
+}
+
+.dashboard-low-stock-grid strong,
+.dashboard-low-stock-grid span {
+  display: block;
+}
+
+.dashboard-low-stock-grid strong {
+  font-size: 11px;
+}
+
+.dashboard-low-stock-grid span {
+  margin-top: 4px;
+  color: #8993a5;
+  font-size: 9.5px;
+}
+
+.dashboard-low-stock-grid > article > div:last-child {
+  text-align: right;
+}
+
+.dashboard-low-stock-grid > article > div:last-child strong {
+  color: #c26012;
+}
+
+@media (max-width: 1200px) {
+  .dashboard-installment-row {
+    grid-template-columns:
+      minmax(240px, 1fr)
+      minmax(180px, .8fr)
+      minmax(160px, .65fr);
+  }
+
+  .dashboard-status-cell {
+    grid-column: 1 / -1;
+    grid-template-columns: auto auto auto;
+    justify-content: end;
+    align-items: center;
+  }
+}
+
+@media (max-width: 780px) {
+  .dashboard-page {
+    padding: 18px;
+  }
+
+  .dashboard-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .dashboard-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .dashboard-actions button {
+    justify-content: center;
+  }
+
+  .dashboard-top-cards,
+  .dashboard-installment-row,
+  .dashboard-low-stock-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-status-cell {
+    grid-column: auto;
+    grid-template-columns: 1fr;
+    justify-items: start;
+  }
+
+  .dashboard-low-stock-grid article {
+    border-right: 0;
+  }
+}
+
+/* RANA_DASHBOARD_READABILITY_START */
+.installment-customer-card p,
+.dashboard-low-stock-card p {
+  font-size: 11px !important;
+  font-weight: 600;
+}
+
+.installment-customer-card > header > span {
+  font-size: 10px !important;
+}
+
+.installment-customer-main strong {
+  font-size: 13px !important;
+}
+
+.installment-customer-main span {
+  font-size: 11px !important;
+}
+
+.installment-customer-main small {
+  font-size: 10px !important;
+}
+
+.installment-progress-cell span,
+.installment-next-cell span {
+  font-size: 10px !important;
+}
+
+.installment-progress-cell strong,
+.installment-next-cell strong {
+  font-size: 12px !important;
+}
+
+.installment-next-cell small {
+  font-size: 11px !important;
+}
+
+.installment-status,
+.installment-status-cell button {
+  font-size: 10px !important;
+}
+
+.dashboard-empty-state span {
+  font-size: 11px !important;
+}
+/* RANA_DASHBOARD_READABILITY_END */
+
+/* RANA_READABILITY_BOOST_START */
+.dashboard-header span {
+  font-size: 13.5px !important;
+  font-weight: 650 !important;
+}
+
+.dashboard-top-card small {
+  font-size: 12px !important;
+  font-weight: 600 !important;
+}
+
+.dashboard-cash-flow p {
+  font-size: 12px !important;
+  font-weight: 600 !important;
+}
+
+.cash-flow-row-label span {
+  font-size: 11.5px !important;
+}
+
+.cash-flow-row-label strong {
+  font-size: 12.5px !important;
+}
+
+.dashboard-small-stats span {
+  font-size: 11.5px !important;
+}
+
+.installment-customer-card p,
+.dashboard-low-stock-card p {
+  font-size: 12px !important;
+  font-weight: 600 !important;
+}
+
+.installment-customer-card > header > span {
+  font-size: 11.5px !important;
+}
+
+.installment-customer-main strong {
+  font-size: 13.5px !important;
+}
+
+.installment-customer-main span {
+  font-size: 12px !important;
+}
+
+.installment-customer-main small {
+  font-size: 11px !important;
+}
+
+.installment-progress-cell span,
+.installment-next-cell span {
+  font-size: 11.5px !important;
+}
+
+.installment-progress-cell strong,
+.installment-next-cell strong {
+  font-size: 13px !important;
+}
+
+.installment-next-cell small {
+  font-size: 12px !important;
+}
+
+.installment-status,
+.installment-status-cell button {
+  font-size: 11px !important;
+}
+
+.dashboard-empty-state span {
+  font-size: 12px !important;
+  font-weight: 600 !important;
+}
+/* RANA_READABILITY_BOOST_END */
