@@ -75,7 +75,7 @@ Printing creates a hidden Electron window, loads the HTML, and calls `webContent
 
 ## Google OAuth and token storage
 
-[cloud-backup-service.cjs](../electron/services/cloud-backup-service.cjs) loads private OAuth configuration from the locations documented in the [README](../README.md#private-google-oauth-configuration). Authorization proceeds as follows:
+[cloud-backup-service.cjs](../electron/services/cloud-backup-service.cjs) loads private OAuth configuration from the locations documented in the [README](../README.md#optional-google-drive-configuration). Authorization proceeds as follows:
 
 1. Generate an OAuth state value and a PKCE verifier with an S256 challenge.
 2. Start an HTTP listener on an available port bound to `127.0.0.1`, using `/oauth2callback`.

@@ -39,13 +39,13 @@ Service filenames in this table are relative to `electron/services/`. Features a
 | `package.json`, `package-lock.json` | Application metadata, commands, packaging configuration and dependency lock |
 | `.gitignore` | Generated-output, historical-material and private-state exclusions |
 
-The four primary documents are [README](../README.md), [CHANGELOG](../CHANGELOG.md), [ARCHITECTURE](ARCHITECTURE.md) and this manifest. No additional primary documentation is required for this repository preparation.
+The primary documents are [README](../README.md), [CHANGELOG](../CHANGELOG.md), [CONTRIBUTING](../CONTRIBUTING.md), [SECURITY](../SECURITY.md), [LICENSE](../LICENSE), [ARCHITECTURE](ARCHITECTURE.md) and this manifest.
 
 ## Development and configuration
 
 Use the Windows/Node.js prerequisites and `npm.cmd` commands in the README. `npm.cmd ci` installs the locked dependencies; it does not provision OAuth credentials or validate the desktop application. No `.env` file is required by the documented startup workflow. The account maintenance utility separately reads `RANA_ADMIN_USERNAME` and `RANA_ADMIN_PASSWORD`; it writes account data and is not a routine setup or validation command.
 
-Google Drive requires the private configuration described under [OAuth setup](../README.md#private-google-oauth-configuration). The loader expects flat fields, rather than an unmodified nested OAuth download. Provision the configuration through a private channel. Do not place real credentials in documentation, command history intended for sharing, or tracked files. Local-only operation does not require a Google connection.
+Google Drive requires the private configuration described under [OAuth setup](../README.md#optional-google-drive-configuration). The loader expects flat fields, rather than an unmodified nested OAuth download. Provision the configuration through a private channel. Do not place real credentials in documentation, command history intended for sharing, or tracked files. Local-only operation does not require a Google connection.
 
 ## Database handling
 
@@ -93,6 +93,7 @@ Before distributing an installer, review the version and private OAuth provision
 | PowerShell rejects `npm.ps1` | Use `npm.cmd` as shown in the README |
 | Electron waits indefinitely for development startup | Confirm Vite is reachable at `http://localhost:5173` and another process has not forced Vite to use a different port |
 | Browser preview cannot perform POS operations | Use Electron; browser-only preview has no preload IPC bridge |
+| `npm ci` or `npm run dist` fails with a Visual Studio or `node-gyp` error | Install Python and Visual Studio Build Tools with the Desktop development with C++ workload, then retry the documented command |
 | Native SQLite module reports an ABI mismatch | Check Node/Electron versions and installation state; review an Electron-compatible native rebuild using the declared `@electron/rebuild` tool before packaging |
 | Google Drive setup is unavailable | Check the private configuration's flat fields and loader locations without exposing their values |
 | Google connection is absent after moving to another profile | Provision the configuration and authorize the account again; token storage can depend on the original OS profile |

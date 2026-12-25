@@ -6,6 +6,9 @@ This file records verified repository changes. It does not reconstruct an undocu
 
 ### Documentation
 
+- Rewrote the README for open-source setup, features, architecture, configuration, and contribution pointers.
+- Added CONTRIBUTING.md and SECURITY.md.
+- Added the MIT LICENSE file and documented Windows C++ build-tool requirements plus current install and packaging limitations.
 - Clarified dependency ranges and locked versions, development commands and packaging requirements.
 - Documented the IPC registration-order exceptions, service-level backup authorization and unencrypted token-storage fallback.
 - Added operational guidance for backups, troubleshooting and future repository maintenance.
